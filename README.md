@@ -19,7 +19,7 @@ Working on this project, I learned:
 *   To create and style basic web page elements such as buttons, lists, and text blocks.
 
 ## 🚀 Live Demo
-[View Agency Project Live](https://anastasiiasmilianets.github.io/flexbox-project/)
+[View Flexbox Project Live](https://anastasiiasmilianets.github.io/flexbox-project/)
 
 ---
 *Trainee Web Developer | Transitioning from Law to Tech | Based in Rijeka, Croatia 🇭🇷*
